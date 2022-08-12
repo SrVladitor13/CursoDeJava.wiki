@@ -8,8 +8,8 @@ Los 4 pilares de la POO son:
 
 -Abstracción: Trata de incorporar a los objetos solamente las cuestiones (atributos y métodos) relevantes para la resolución del problema, y descartando lo demás. Busca simplificar lo máximo posible.
 
--Encapsulamiento: Nos permite controlar quien puede ver y/o modificar cada atributo del objeto.
+-Encapsulamiento: Nos permite controlar quien puede ver y/o modificar cada atributo del objeto, es decir, declarar solo los setters y getters que sean necesarios
 
 -Herencia: Algunos objetos pueden heredar a otros objetos. Esto quiere decir que el objeto que está por debajo (hijo) posee los atributos y métodos del objeto al que deriva (padre).
 
--Polimorfismo: Busca crear métodos que puedan ser utilizados con distintos tipos de objetos mediante el polimorfismo
+-Polimorfismo: Busca crear métodos que puedan ser utilizados con distintos tipos de objetos mediante la herencia.
