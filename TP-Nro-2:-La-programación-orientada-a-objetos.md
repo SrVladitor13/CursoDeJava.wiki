@@ -5,6 +5,7 @@ La POO es un paradigma de programación, es decir, un estilo de programación, q
 2) ¿Cuáles son los pilares de la POO?
 
 Los 4 pilares de la POO son:
+
 -Abstracción: Trata de incorporar a los objetos solamente las cuestiones (atributos y métodos) relevantes para la resolución del problema, y descartando lo demás. Busca simplificar lo máximo posible.
 
 -Encapsulamiento: Nos permite controlar quien puede ver y/o modificar cada atributo del objeto.
